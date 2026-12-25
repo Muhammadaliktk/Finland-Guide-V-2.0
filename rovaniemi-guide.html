@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rovaniemi pocket guide</title>
+<meta name="claude:search" content="A phone travel guide for a winter trip to Rovaniemi. Tap a place to open Google Maps directions by foot, bus or taxi, with aurora spots, sights, food, transport stops and a day plan.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f4fb;--card:#fff;--ink:#141c3a;--mute:#525d7e;--line:#dbe1f0;--go:#1f3a93;--on:#fff;--warm:#ffc96b;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1430;--card:#172048;--ink:#eef2ff;--mute:#aab4da;--line:#2b376b;--go:#7df0c2;--on:#08261c;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1430;--card:#172048;--ink:#eef2ff;--mute:#aab4da;--line:#2b376b;--go:#7df0c2;--on:#08261c;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Sora,system-ui,sans-serif}
+header{padding:32px 20px 40px;color:#fff;background:radial-gradient(120% 60% at 80% 100%,#4ee0ac99,transparent),radial-gradient(80% 70% at 10% 90%,#7b4fd199,transparent),#0f1a4a}
+h1{margin:0;font-size:32px;line-height:1.1}header p{margin:8px 0 0;color:var(--warm);font-weight:600}
+main{max-width:640px;margin:auto;padding:0 14px 96px}h2{font-size:20px;margin:28px 0 10px}
+label{display:block;font-weight:600;font-size:14px;margin-top:12px}small{color:var(--mute);display:block;font-size:13px}
+input,select{width:100%;font:inherit;min-height:48px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+details,.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 16px 14px;margin-top:14px}
+summary{font-weight:700;padding:12px 0 4px;cursor:pointer}
+#tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:8px;overflow-x:auto;padding:10px 0;margin:0;background:var(--bg)}
+button{flex:none;font:inherit;font-weight:600;min-height:44px;padding:8px 18px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink)}
+button[aria-pressed=true]{background:var(--go);color:var(--on);border-color:var(--go)}
+a.p{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:68px;padding:10px 10px 10px 16px;margin-bottom:8px;background:var(--card);border-radius:14px;color:inherit;text-decoration:none}
+a.p b{font-weight:600}a.p span{flex:none;background:var(--go);color:var(--on);border-radius:10px;padding:10px 16px;font-weight:700}
+a.p:active{opacity:.7}:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
+ul{padding-left:20px}li{margin-bottom:10px}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);z-index:10}
+.bar a{flex:1;text-align:center;padding:16px 4px;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header{position:relative;height:300px;padding:28px 20px;background:#101b52;overflow:hidden}
+header svg{position:absolute;left:0;bottom:-1px;width:100%;height:100%}header div{position:relative;text-shadow:0 2px 10px #0008}
+h2{border-left:6px solid var(--warm);padding-left:10px}
+a.p{--c:#1f7a5c;border-left:6px solid var(--c);box-shadow:0 3px 10px #101b5218}
+a.p i{font-style:normal;font-size:24px;flex:none}a.p div{flex:1}a.p span{background:var(--c);color:#fff}
+#plan+.box ul{list-style:none;padding:0}#plan+.box li{border-left:3px dashed var(--warm);padding:2px 0 8px 14px;margin:0}#plan+.box li b{display:block}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:6px 0}.btn{display:inline-block;margin:0 6px 8px 0;padding:11px 16px;border-radius:12px;background:var(--go);color:var(--on);font-weight:700;text-decoration:none}.btn.red{background:#c62828;color:#fff}
+.acts{display:flex;gap:8px;margin:-4px 0 12px}.acts button{min-height:34px;padding:4px 12px;font-size:13px}
+#home{position:fixed;right:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 68px);z-index:11;background:var(--warm);color:#1b1400;border:0;box-shadow:0 4px 14px #0005}main{padding-bottom:140px}
+.acts{flex-wrap:wrap}.acts a.live{display:flex;align-items:center;min-height:40px;padding:4px 14px;border-radius:99px;background:var(--warm);color:#1b1400;font-weight:700;font-size:13px;text-decoration:none}
+:root{--bg:#eef5ff;--go:#003580;--line:#cfe0f7}
+h2{border:0;padding:0;color:var(--go)}h2::before{content:"❄ "}
+details,.box{box-shadow:0 6px 18px #00358014;border-radius:20px}a.p{border-radius:18px}
+.bar{border-top:3px solid var(--go)}
+.fi{display:inline-block;width:34px;height:22px;border-radius:3px;margin-bottom:8px;background:linear-gradient(#003580,#003580) 0 50%/100% 6px no-repeat,linear-gradient(#003580,#003580) 9px 0/6px 100% no-repeat,#fff}
+.flake{position:fixed;top:-30px;z-index:9;pointer-events:none;color:#6fa8ee;text-shadow:0 0 3px #fff;line-height:1;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--x),110vh) rotate(360deg)}}
+.nosnow .flake{display:none}#snow{position:absolute;top:calc(env(safe-area-inset-top,0px) + 12px);right:12px;z-index:11}
+</style>
+</head>
+<body>
+<header><svg viewBox="0 0 400 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<g fill="none" stroke-linecap="round" opacity=".55"><path d="M-20 90C70 10 150 120 240 50S370 40 430 10" stroke="#4ff0b0" stroke-width="34"/><path d="M-20 130C90 60 170 140 280 80S390 80 430 50" stroke="#9a6cff" stroke-width="22"/></g>
+<path stroke="#fff" stroke-width="3" stroke-linecap="round" d="M30 30h0M95 55h0M180 22h0M260 100h0M330 75h0M375 130h0M55 110h0"/>
+<path fill="#9fc3ee" d="M0 190q90-55 190-12t210-25v80H0z"/><path fill="#173a4d" d="M30 205l18-55 18 55zM58 210l14-42 14 42zM330 200l20-62 20 62z"/>
+<path fill="#c4574a" d="M255 180h40v28h-40z"/><path fill="#fff" d="M250 182l25-22 25 22z"/><path fill="#ffc96b" d="M265 190h9v10h-9z"/>
+<path style="fill:var(--bg)" d="M0 215q110-30 220-5t180-12v32H0z"/></svg>
+<div><span class="fi" role="img" aria-label="Finnish flag"></span><h1>Rovaniemi pocket guide</h1><p>Tervetuloa! Your Lapland tour, 10 to 14 January 2027</p></div></header>
+<main>
+<h2 id="today">Today</h2><nav id="days" class="chips"></nav><div id="day"></div>
+<details id="stays" open><summary>Your stays</summary>
+<p>For each stay, paste the address from the Airbnb app. For distances, paste map coordinates instead (in Google Maps, press and hold on the house).</p>
+<label for="a1">Stay 1, 10 to 12 January</label><input id="a1" placeholder="Address or 66.51, 25.73">
+<small>Listing says: Arktikum 600 m, centre 1 km, Santa Claus Village 8 km, airport 9 km.</small>
+<label for="a2">Stay 2, 12 to 14 January</label><input id="a2" placeholder="Address or 66.53, 25.80">
+<small>Listing says: Santa Claus Village 2.5 km, centre 7 km, airport 3.5 km, bus stop 600 m.</small>
+</details>
+<div class="row"><div><label for="from">Start directions from</label><select id="from"><option value="">Where I am now</option><option value="a1">Stay 1</option><option value="a2">Stay 2</option></select>
+</div><div><label for="mode">Travel by</label><select id="mode"><option value="transit">Bus</option><option value="walking">Walking</option><option value="driving">Taxi or car</option></select>
+</div></div>
+<h2 id="places">Places</h2><section><input id="q" type="search" placeholder="Search places" aria-label="Search places"><nav id="filters" class="chips"></nav><nav id="tabs"></nav><div id="list"></div></section>
+<h2 id="sos">Emergency</h2><div class="box">
+<p><a class="btn red" href="tel:112">Call 112, any emergency</a></p>
+<p><a class="btn" href="tel:116117">116 117 medical advice</a> <a class="btn" href="tel:+358800147111">Poison centre 0800 147 111</a> <a class="btn" href="tel:+358295419800">Police, not urgent</a></p>
+<small>Lapland Central Hospital, Ounasrinteentie 22. The free 112 Suomi app sends your location when you call with it.</small>
+<label for="h">Host, insurer and embassy numbers</label><input id="h" placeholder="Saved only on this phone"></div>
+<h2>Bus 8</h2><div class="box"><p>Links the centre, Santa Claus Village and the airport. Board at the stop nearest your stay: tap below, then check the side of the road and the time.</p><p><a class="btn" id="b8" target="_blank" rel="noopener">Bus from here to the Village</a></p></div>
+<h2 id="travel">Getting around</h2><div class="box">
+<ul>
+<li>Bus 8 links the city centre, Santa Claus Village and the airport. Near stay 2 it’s about hourly, so check times before you go out.</li>
+<li>To see bus stops, open Google Maps, tap the layers button and turn on Public transport.</li>
+<li>You don’t need a ferry for any place here.</li>
+<li>Far aurora spots: take a taxi and arrange your ride back first, or join a tour. Emergency number: 112.</li>
+</ul>
+</div>
+</main>
+<button id="home">Take me home</button><nav class="bar" aria-label="Sections"><a href="#today">Today</a><a href="#places">Places</a><a href="#travel">Travel</a><a href="#sos">SOS</a><a href="#stays">Stays</a></nav>
+<script>
+const P={
+Transport:["Rovaniemi bus station","Rovaniemi railway station","Rovaniemi Airport|66.5604,25.8304","Bus stop"],
+Aurora:["Ounasvaara Observation Tower|66.5023,25.7667","Ounasvaara Lookout|66.5024,25.7828","Arktikum Arboretum|66.5100,25.7259","Aurora viewing spot Sodankyläntie (far)|66.5824,26.0253","Kuninkaanlaavu (hard access)|66.5657,25.6968","Northern Lights Park (far)|66.6349,25.0380"],
+Sights:["Santa Claus Village|66.5435,25.8476","Arctic Circle Line|66.5435,25.8469","Santa Claus Office|66.5435,25.8479","Arktikum|66.5076,25.7261","Korundi art museum|66.5008,25.7180","Rovaniemi Church|66.4947,25.7293","Lordi’s Square|66.5025,25.7305","Syväsenvaara Tower|66.5379,25.7976","Häkinvaaran kammi|66.5290,25.8636"],
+Activities:["Arctic Circle Husky Park|66.5438,25.8540","Snowman World|66.5426,25.8459","SantaPark|66.5393,25.7969","Santa Claus Secret Forest|66.5396,25.7996","Ounasvaara Ski Resort|66.5074,25.7920","Ounasvaara Winter Trail|66.5016,25.7511"],
+Food:["Curry Masala|66.5017,25.7279","Santa’s Döner Kebab|66.5029,25.7301","Desi Darbar|66.5027,25.7246","Turkinpippuri|66.5017,25.7307","Marmaris Pizza & Kebab|66.5017,25.7253","Ravintola House|66.5034,25.7270","Restaurant Glena|66.5020,25.7322","Wonton Soup|66.5007,25.7268","Pizzeria Magenta|66.4958,25.7190","Paras Pizza|66.5191,25.7555","Kotipizza Koskikatu|66.5018,25.7347","Burger King|66.5031,25.7276","McDonald’s Lampela|66.4955,25.7114","Hesburger Sampokeskus|66.5023,25.7300","Hesburger Saarenkylä|66.5180,25.7549","Hesburger Teollisuustie|66.4919,25.6886","Friends & Brgrs|66.5030,25.7256","Pure Burger|66.5029,25.7346","Kauppayhtiö|66.5029,25.7348","Golden Bowl Dim Sum|66.5441,25.8483","Arctic Circle Pizza & Burger|66.5439,25.8505"]};
+const $=id=>document.getElementById(id);let tab="Aurora";
+const co=s=>{const m=(s||"").match(/^\s*(-?\d+\.\d+)\s*,\s*(-?\d+\.\d+)\s*$/);return m&&[+m[1],+m[2]]};
+function km(a,b){const r=Math.PI/180,x=(b[1]-a[1])*r*Math.cos((a[0]+b[0])*r/2),y=(b[0]-a[0])*r;return (6371*Math.hypot(x,y)).toFixed(1)}
+const T={"Curry Masala":"€€. From 13:00 weekdays, 12:00 weekends. Confirm halal","Santa’s Döner Kebab":"€€. 11–21, closed Sunday. Ask about halal","Desi Darbar":"11–20, closed Sunday. Ask about halal","Turkinpippuri":"€. Open late. Ask about halal","Marmaris Pizza & Kebab":"€. Open late. Confirm halal carefully","Wonton Soup":"€. Closed Sunday","Restaurant Glena":"€. Buffet, Sunday until 18:00","Burger King":"€. Usually 24 hours","McDonald’s Lampela":"€. Usually 24 hours","Hesburger Sampokeskus":"€. Open late most days","Arktikum":"About €22. Usually 10–18","Korundi art museum":"Closed Monday","Rovaniemi Church":"Closed Saturday","Santa Claus Village":"Free entry, activities cost extra","Snowman World":"About €35","SantaPark":"From €42. 10–18","Ounasvaara Ski Resort":"Day pass about €49, gear extra","Arctic Circle Husky Park":"Short ride from about €63. 9–16","Northern Lights Park (far)":"About 35 km out. Book and arrange transport","Aurora viewing spot Sodankyläntie (far)":"Go by taxi","Kuninkaanlaavu (hard access)":"Skip in deep snow"};
+const FREE=["Ounasvaara Observation Tower","Ounasvaara Lookout","Arktikum Arboretum","Santa Claus Village","Arctic Circle Line","Lordi’s Square","Rovaniemi Church","Ounasvaara Winter Trail"];
+const F={"Halal (ask)":["Curry Masala","Santa’s Döner Kebab","Desi Darbar"],Free:FREE,"Open late":["Turkinpippuri","Marmaris Pizza & Kebab","Burger King","McDonald’s Lampela","Hesburger Sampokeskus"],Favourites:null};
+const D={10:["Arktikum","Arktikum Arboretum","Lordi’s Square"],11:["Rovaniemi Church","Ounasvaara Ski Resort","Ounasvaara Observation Tower"],12:["Santa Claus Village","Arctic Circle Husky Park","Snowman World"],13:["SantaPark","Northern Lights Park (far)"],14:["Rovaniemi Airport"]};
+const get=k=>{try{return JSON.parse(localStorage.getItem(k))||[]}catch(e){return[]}};
+let done=get("done"),fav=get("fav"),filter="",me=null,note="";
+const now=new Date(),inTrip=now.getFullYear()==2027&&!now.getMonth()&&D[now.getDate()];
+let day=inTrip?now.getDate():10;
+const ALL=Object.entries(P).flatMap(([k,v])=>v.map(s=>{const [n,c]=s.split("|");return{n,c,k}}));
+const xy=o=>o.c&&o.c.split(",").map(Number);
+function link(to,origin){let u="https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(to)+"&travelmode="+$("mode").value;return origin?u+"&origin="+encodeURIComponent(origin):u}
+function card(o){const origin=$("from").value?$($("from").value).value.trim():"";
+const [ic,col]={Transport:["🚌","#2456b3"],Aurora:["🌌","#6b45b8"],Sights:["🎅","#b83b3b"],Activities:["🛷","#14756b"],Food:["🍽️","#a85a0a"]}[o.k];
+const bus=o.n=="Bus stop";
+const url=bus?"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("bus stop near "+(origin||"Rovaniemi")):link(o.c||o.n,origin);
+const d=o.c?[["a1","Stay 1"],["a2","Stay 2"]].map(([i,l])=>{const h=co($(i).value);return h?`${l}: ${km(h,xy(o))} km`:""}).concat(me&&o.c?`You: ${km(me,xy(o))} km`:"").filter(Boolean).join(", "):"";
+return `<a class="p" style="--c:${col}" href="${url}" target="_blank" rel="noopener"><i aria-hidden="true">${ic}</i><div><b>${bus?"Bus stops nearby":o.n}</b><small>${T[o.n]||""}</small><small>${d}</small></div><span>${bus?"Find":"Route"}</span></a><div class="acts">${bus?"":`<a class="live" href="${link(o.c||o.n,"")}&dir_action=navigate" target="_blank" rel="noopener">📍 From where I am</a>`}<button data-done="${o.n}" aria-pressed="${done.includes(o.n)}">Visited</button><button data-fav="${o.n}" aria-pressed="${fav.includes(o.n)}">Favourite</button></div>`}
+function draw(){
+const chip=(a,v,t,on)=>`<button data-${a}="${v}" aria-pressed="${on}">${t}</button>`;
+$("tabs").innerHTML=Object.keys(P).map(k=>chip("tab",k,k,k==tab)).join("");
+$("filters").innerHTML=Object.keys(F).map(k=>chip("f",k,k,k==filter)).join("")+chip("near","1","Near me",!!me)+`<small>${note}</small>`;
+$("days").innerHTML=Object.keys(D).map(k=>chip("day",k,"Jan "+k,k==day)).join("");
+$("day").innerHTML=D[day].map(n=>card(ALL.find(o=>o.n==n)||ALL.find(o=>o.n.startsWith(n)))).join("")+(day==10?"<small>Evening: guided aurora tour.</small>":"")+(day==12?"<small>Moving day: check out of stay 1 and ask where to leave bags.</small>":"");
+const q=$("q").value.toLowerCase();
+let l=ALL.filter(o=>q||filter?(!q||o.n.toLowerCase().includes(q))&&(!filter||(F[filter]||fav).includes(o.n)):o.k==tab);
+if(me)l.sort((a,b)=>(a.c?+km(me,xy(a)):1e4)-(b.c?+km(me,xy(b)):1e4));
+$("list").innerHTML=l.map(card).join("")||"<p>No places match. Clear the search or filter.</p>";
+$("b8").href="https://www.google.com/maps/dir/?api=1&destination=Santa+Claus+Village&travelmode=transit"}
+document.onclick=e=>{const b=e.target.closest("button");if(!b)return;const x=b.dataset;
+if(x.tab){tab=x.tab;filter="";$("q").value=""}
+if(x.f)filter=filter==x.f?"":x.f;
+if(x.day)day=+x.day;
+for(const [k,a] of [["done",done],["fav",fav]])if(x[k]){const i=a.indexOf(x[k]);i<0?a.push(x[k]):a.splice(i,1);try{localStorage.setItem(k,JSON.stringify(a))}catch(e){}}
+if(x.near){const no=()=>{note="Location is blocked here. Allow it, or use the GitHub copy.";draw()};
+if(me){me=null}else if(navigator.geolocation)navigator.geolocation.getCurrentPosition(p=>{me=[p.coords.latitude,p.coords.longitude];note="";draw()},no);else no()}
+if(b.id=="home"){const i=(inTrip?now.getDate():day)<12?"a1":"a2",v=$(i).value.trim();
+if(v)window.open(link(v),"_blank","noopener");else{$("stays").open=true;$(i).scrollIntoView();$(i).focus()}return}
+draw()};
+for(const i of ["a1","a2","from","mode","h"]){try{const v=localStorage.getItem(i);if(v!==null)$(i).value=v}catch(e){}
+$(i).addEventListener("input",()=>{try{localStorage.setItem(i,$(i).value)}catch(e){}draw()})}
+$("q").oninput=draw;
+if($("a1").value&&$("a2").value)$("stays").open=false;
+onhashchange=()=>{if(location.hash=="#stays")$("stays").open=true};
+try{navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}
+draw();
+</script>
+<script>
+for(let i=0;i<50;i++){const f=document.createElement("span");f.className="flake";f.textContent=i%4?"❄":"❅";f.setAttribute("aria-hidden","true");const t=8+Math.random()*10;f.style.cssText=`left:${Math.random()*96}%;font-size:${14+Math.random()*16}px;opacity:${.7+Math.random()*.3};animation-duration:${t}s;animation-delay:-${Math.random()*t}s;--x:${Math.random()*60-30}px`;document.body.appendChild(f)}
+{const b=document.createElement("button");b.id="snow";b.textContent="❄ Snow on/off";b.addEventListener("click",e=>{e.stopPropagation();document.body.classList.toggle("nosnow")});document.body.appendChild(b)}
+</script>
+</body>
+</html>
